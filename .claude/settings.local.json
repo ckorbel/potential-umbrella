@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod:*)",
+      "Bash(git:*)",
+      "Bash(go version:*)",
+      "Bash(migrate:*)",
+      "Bash(docker:*)",
+      "Bash(mkdir:*)",
+      "Bash(go get:*)",
+      "Bash(go run:*)",
+      "Bash(go build:*)",
+      "Bash(open:*)",
+      "Bash(lsof:*)",
+      "Bash(curl:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

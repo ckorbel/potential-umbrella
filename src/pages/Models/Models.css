@@ -2,7 +2,10 @@
   min-height: calc(100vh - 53px);
   background: #f9fafb;
   color: #111827;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
 }
 
 /* ── Top bar ─────────────────────────────────────────── */
@@ -44,7 +47,9 @@
   color: #111827;
   outline: none;
   box-sizing: border-box;
-  transition: border-color 0.15s, box-shadow 0.15s;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
 }
 
 .models-search:focus {
@@ -80,7 +85,9 @@
   border: 1px solid #e5e7eb;
   border-radius: 8px;
   font-size: 0.875rem;
-  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 0.6rem center;
+  background: #fff
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E")
+    no-repeat right 0.6rem center;
   color: #374151;
   cursor: pointer;
   outline: none;
@@ -97,8 +104,8 @@
 .models-layout {
   display: flex;
   align-items: flex-start;
-  max-width: 1280px;
-  margin: 0 auto;
+  /* max-width: 1280px;
+  margin: 0 auto; */
   padding: 1.5rem;
   gap: 1.5rem;
 }
@@ -188,7 +195,9 @@
   border-radius: 8px;
   color: #6b7280;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s;
+  transition:
+    background 0.15s,
+    color 0.15s;
 }
 
 .reset-btn:hover {
@@ -223,7 +232,9 @@
   align-items: center;
   gap: 1rem;
   cursor: pointer;
-  transition: box-shadow 0.15s, border-color 0.15s;
+  transition:
+    box-shadow 0.15s,
+    border-color 0.15s;
   text-decoration: none;
   color: inherit;
 }
@@ -285,11 +296,26 @@
   white-space: nowrap;
 }
 
-.task-badge--nlp       { background: #dbeafe; color: #1d4ed8; }
-.task-badge--vision    { background: #ede9fe; color: #7c3aed; }
-.task-badge--audio     { background: #dcfce7; color: #16a34a; }
-.task-badge--multimodal { background: #ffedd5; color: #ea580c; }
-.task-badge--other     { background: #f3f4f6; color: #374151; }
+.task-badge--nlp {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.task-badge--vision {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+.task-badge--audio {
+  background: #dcfce7;
+  color: #16a34a;
+}
+.task-badge--multimodal {
+  background: #ffedd5;
+  color: #ea580c;
+}
+.task-badge--other {
+  background: #f3f4f6;
+  color: #374151;
+}
 
 .model-card__dot {
   color: #d1d5db;
@@ -342,35 +368,116 @@
 
 /* ── Dark mode ─────────────────────────────────────── */
 @media (prefers-color-scheme: dark) {
-  .models-page        { background: #111827; color: #f9fafb; }
-  .models-topbar      { background: #1f2937; border-color: #374151; }
-  .models-search      { background: #374151; border-color: #4b5563; color: #f9fafb; }
-  .models-search:focus { background: #374151; border-color: #6366f1; }
-  .models-search::placeholder { color: #6b7280; }
-  .models-sort        { background-color: #374151; border-color: #4b5563; color: #f9fafb; }
-  .models-count       { color: #9ca3af; }
-  .models-count strong { color: #f9fafb; }
-  .models-sidebar     { background: #1f2937; border-color: #374151; }
-  .filter-section__title { color: #9ca3af; }
-  .filter-option__label  { color: #d1d5db; }
-  .filter-option:hover   { background: #374151; }
-  .filter-option--active .filter-option__label { color: #818cf8; }
-  .filter-section__divider { border-color: #374151; }
-  .reset-btn          { background: #1f2937; border-color: #374151; color: #9ca3af; }
-  .reset-btn:hover    { background: #374151; color: #f9fafb; border-color: #4b5563; }
-  .model-card         { background: #1f2937; border-color: #374151; color: #f9fafb; }
-  .model-card:hover   { border-color: #4b5563; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
-  .model-card__name   { color: #f9fafb; }
-  .model-card__name-author { color: #9ca3af; }
+  .models-page {
+    background: #111827;
+    color: #f9fafb;
+  }
+  .models-topbar {
+    background: #1f2937;
+    border-color: #374151;
+  }
+  .models-search {
+    background: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+  }
+  .models-search:focus {
+    background: #374151;
+    border-color: #6366f1;
+  }
+  .models-search::placeholder {
+    color: #6b7280;
+  }
+  .models-sort {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+  }
+  .models-count {
+    color: #9ca3af;
+  }
+  .models-count strong {
+    color: #f9fafb;
+  }
+  .models-sidebar {
+    background: #1f2937;
+    border-color: #374151;
+  }
+  .filter-section__title {
+    color: #9ca3af;
+  }
+  .filter-option__label {
+    color: #d1d5db;
+  }
+  .filter-option:hover {
+    background: #374151;
+  }
+  .filter-option--active .filter-option__label {
+    color: #818cf8;
+  }
+  .filter-section__divider {
+    border-color: #374151;
+  }
+  .reset-btn {
+    background: #1f2937;
+    border-color: #374151;
+    color: #9ca3af;
+  }
+  .reset-btn:hover {
+    background: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+  }
+  .model-card {
+    background: #1f2937;
+    border-color: #374151;
+    color: #f9fafb;
+  }
+  .model-card:hover {
+    border-color: #4b5563;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  .model-card__name {
+    color: #f9fafb;
+  }
+  .model-card__name-author {
+    color: #9ca3af;
+  }
   .model-card__param,
-  .model-card__updated { color: #9ca3af; }
-  .model-card__dot    { color: #4b5563; }
-  .model-card__stat   { color: #9ca3af; }
-  .task-badge--nlp    { background: #1e3a5f; color: #93c5fd; }
-  .task-badge--vision { background: #2e1065; color: #c4b5fd; }
-  .task-badge--audio  { background: #052e16; color: #86efac; }
-  .task-badge--multimodal { background: #431407; color: #fdba74; }
-  .task-badge--other  { background: #374151; color: #d1d5db; }
-  .model-card__new    { background: #422006; color: #fde68a; }
-  .no-results         { color: #6b7280; }
+  .model-card__updated {
+    color: #9ca3af;
+  }
+  .model-card__dot {
+    color: #4b5563;
+  }
+  .model-card__stat {
+    color: #9ca3af;
+  }
+  .task-badge--nlp {
+    background: #1e3a5f;
+    color: #93c5fd;
+  }
+  .task-badge--vision {
+    background: #2e1065;
+    color: #c4b5fd;
+  }
+  .task-badge--audio {
+    background: #052e16;
+    color: #86efac;
+  }
+  .task-badge--multimodal {
+    background: #431407;
+    color: #fdba74;
+  }
+  .task-badge--other {
+    background: #374151;
+    color: #d1d5db;
+  }
+  .model-card__new {
+    background: #422006;
+    color: #fde68a;
+  }
+  .no-results {
+    color: #6b7280;
+  }
 }

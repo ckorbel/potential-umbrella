@@ -118,6 +118,19 @@ Routes are defined in `App.tsx`. Add new routes there and create the correspondi
 
 ---
 
+## Prettier
+
+```json
+{
+  "semi": true,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "trailingComma": "es5"
+}
+```
+
+---
+
 ## Code Style
 
 - **TypeScript**: Strict mode is on. Always type response shapes; avoid `any`.
